@@ -1,0 +1,100 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &1168550925101301051
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: b9a284d3586d9d3e2b1ecaeb6f05eacf, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b9a284d3586d9d3e2b1ecaeb6f05eacf, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b9a284d3586d9d3e2b1ecaeb6f05eacf, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b9a284d3586d9d3e2b1ecaeb6f05eacf, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.08531906
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b9a284d3586d9d3e2b1ecaeb6f05eacf, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.09585882
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b9a284d3586d9d3e2b1ecaeb6f05eacf, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 1.3267572
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b9a284d3586d9d3e2b1ecaeb6f05eacf, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b9a284d3586d9d3e2b1ecaeb6f05eacf, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.000000021855692
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b9a284d3586d9d3e2b1ecaeb6f05eacf, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b9a284d3586d9d3e2b1ecaeb6f05eacf, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b9a284d3586d9d3e2b1ecaeb6f05eacf, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b9a284d3586d9d3e2b1ecaeb6f05eacf, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b9a284d3586d9d3e2b1ecaeb6f05eacf, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: b9a284d3586d9d3e2b1ecaeb6f05eacf, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 3ce92eef969d2fb5eafc735a4677d856, type: 2}
+    - target: {fileID: 919132149155446097, guid: b9a284d3586d9d3e2b1ecaeb6f05eacf, type: 3}
+      propertyPath: m_Name
+      value: selo_crvena
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: b9a284d3586d9d3e2b1ecaeb6f05eacf, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4460154801510021125}
+  m_SourcePrefab: {fileID: 100100000, guid: b9a284d3586d9d3e2b1ecaeb6f05eacf, type: 3}
+--- !u!1 &2087118475034148970 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: b9a284d3586d9d3e2b1ecaeb6f05eacf, type: 3}
+  m_PrefabInstance: {fileID: 1168550925101301051}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &4460154801510021125
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2087118475034148970}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d02607d9159f7525afd6ca792df6ba6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Settlement
+  Vertex: {fileID: 0}
+  redCityPrefab: {fileID: -1241472008403130011, guid: d698b144d4ab7adc1a087a2708ea98d3, type: 3}
+  blueCityPrefab: {fileID: -2018867264730819822, guid: 34eedff0797c249bdbfb57d6cf6e2165, type: 3}
+  whiteCityPrefab: {fileID: -8348748761988824032, guid: decbf155feda8d6b79c90900e8551bff, type: 3}
+  orangeCityPrefab: {fileID: -4211910212547394666, guid: 3397b0d77d074cf5189f322382a2c2e9, type: 3}
