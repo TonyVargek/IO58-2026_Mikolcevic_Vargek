@@ -6,6 +6,7 @@ A full 3D implementation of the classic strategy board game **Settlers of Catan*
 
 ## 📖 Table of Contents
 1. [Game Overview](#-game-overview)
+   - [Gameplay Screenshots](#️-gameplay-screenshots)
 2. [How to Run the Game](#-how-to-run-the-game)
 3. [Camera Controls](#-camera-controls)
 4. [Models, Prefabs & Color Coding](#-models-prefabs--color-coding)
@@ -40,6 +41,22 @@ A full 3D implementation of the classic strategy board game **Settlers of Catan*
 
 ## 🌟 Game Overview
 In this Catan adaptation, 4 players compete on a modular hexagonal island to gather resources (**Wood, Brick, Sheep, Wheat, Ore**), build settlements, upgrade them to cities, construct roads, trade with other players and the bank, play tactical development cards, and race to achieve victory points.
+
+---
+
+## 🖼️ Gameplay Screenshots
+A walkthrough of a full game session, from launch to victory.
+
+| | |
+| :---: | :---: |
+| **Starting Screen**<br>Main menu shown on game launch.<br>![Starting Screen](Screenshots/01_starting_screen.png) | **Initial Board Setup**<br>Freshly generated hex board during the Snake Draft placement phase.<br>![Initial Board Setup](Screenshots/02_initial_board_setup.png) |
+| **First Dice Roll**<br>The dice manager producing the game's opening roll.<br>![First Dice Roll](Screenshots/03_first_dice_roll.png) | **Info Screen**<br>Collapsible in-game reference panel with rules and building costs.<br>![Info Screen](Screenshots/04_info_screen.png) |
+| **Rolling a 7 — Moving the Robber**<br>A 7 was rolled, sending the active player into `MoveRobber` state.<br>![Rolling a 7 - Move the Robber](Screenshots/05_last_roll_7_move_bandit.png) | **Development Card Purchased**<br>A player buying a card from the development card deck.<br>![Development Card Bought](Screenshots/06_bought_dev_card.png) |
+| **Requesting a Player Trade**<br>Trade Panel used to propose a resource offer to another player.<br>![Request Player Trading](Screenshots/07_request_player_trading.png) | **Accepting a Trade Offer**<br>The receiving player reviewing and accepting the trade offer.<br>![Accept Offer](Screenshots/08_accept_offer.png) |
+| **Invalid Road Placement**<br>Attempting to build a road on an illegal edge — highlighted red.<br>![Invalid Building Road](Screenshots/09_invalid_building_road.png) | **Valid Road Placement**<br>A legal road edge highlighted green and ready to build.<br>![Valid Building Road](Screenshots/10_valid_building_road.png) |
+| **Invalid Settlement Placement**<br>Settlement blocked by the distance rule — highlighted red.<br>![Invalid Building Settlement](Screenshots/11_invalid_building_settlement.png) | **Longest Road & Settlement Built**<br>A player extending their road network and claiming the Longest Road bonus.<br>![Build Longest Road and Settlement](Screenshots/12_build_longest_road_and_settlement.png) |
+| **City Successfully Built**<br>A settlement upgraded to a city, doubling its resource yield.<br>![Valid City Built](Screenshots/13_valid_city_built.png) | **Beneficial 3:1 Port Trade**<br>Using a generic port to trade 3 identical resources for 1 of choice.<br>![Beneficial Trade - Dock Owner 3:1](Screenshots/14_beneficial_trade_dock_owner_3_1.png) |
+| **Beneficial 2:1 Port Trade**<br>Using a specific resource port for a favorable 2:1 bank exchange.<br>![Beneficial Trade - Resource 2:1](Screenshots/15_beneficial_trade_resource_2_1.png) | **Victory Screen**<br>The `WinnerPanel` displaying the winning player once the VP threshold is reached.<br>![Victory Screen](Screenshots/16_victory_screen.png) |
 
 ---
 
